@@ -27,7 +27,7 @@ Most chord charts use fixed, standard chord shapes. I wanted to change the diagr
 
 ## Built with
 
-Plain HTML, CSS, and JavaScript in a single file. Hosted on GitHub Pages. Designed and tested by me on an iPad, built with the help of Claude (AI).
+Plain HTML, CSS, and JavaScript in a single file. Hosted on GitHub Pages. 
 
 ## Author
 
